@@ -2,7 +2,10 @@
 layout: page
 title: "Interested in helping at BSidesSF 2026?"
 todo: update the slack link with something programatic from site.socials 
+published: false
 ---
+
+^^^^  SEE ABOVE TO PUBLISH ^^^^
 
 - [tl;dr](#tldr)
 - [Roles](#roles)
