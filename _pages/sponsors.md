@@ -3,6 +3,17 @@ layout: page
 title: "Sponsors"
 ---
 
+Thank you to our many sponsors for making BSidesSF possible over the years.
+
+We are getting set up for BSidesSF 2027, April 3-4 at Pier 27.
+
+Sponsorship will be available soon, keep an eye on this space.
+
+If you have questions, please 
+reach out to the team: sponsors@bsidessf.org
+
+
+{% comment %}
 Our fantastic sponsors make BSidesSF financially possible year after year --
 none of this is possible without them!
 
@@ -42,3 +53,4 @@ Sponsorships for BSidesSF 2026 are sold out. Considering joining us as a
     </div>
   </div>
 {% endfor %}
+{% endcomment %}
